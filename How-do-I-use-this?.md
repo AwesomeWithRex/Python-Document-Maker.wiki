@@ -1,0 +1,2 @@
+Download [Python](https://www.python.org/downloads/) first of all, now edit the file called: ```text.txt``` and save it, double click: ```main.py```
+and it should generate a file called: ```the.html``` if you need more help, idk, try the [Website](https://awesomewithrex.github.io/Python-Document-Maker/).
